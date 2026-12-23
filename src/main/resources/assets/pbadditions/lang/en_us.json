@@ -1,0 +1,13 @@
+{
+  "itemGroup.pbadditions": "Example Mod Tab",
+  "block.pbadditions.example_block": "Example Block",
+  "item.pbadditions.example_item": "Example Item",
+
+  "pbadditions.configuration.title": "PB Additions Configs",
+  "pbadditions.configuration.section.pbadditions.common.toml": "PB Additions Configs",
+  "pbadditions.configuration.section.pbadditions.common.toml.title": "PB Additions Configs",
+  "pbadditions.configuration.items": "Item List",
+  "pbadditions.configuration.logDirtBlock": "Log Dirt Block",
+  "pbadditions.configuration.magicNumberIntroduction": "Magic Number Text",
+  "pbadditions.configuration.magicNumber": "Magic Number"
+}
